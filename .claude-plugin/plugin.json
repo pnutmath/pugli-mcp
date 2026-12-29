@@ -1,0 +1,16 @@
+{
+  "name": "pugli",
+  "displayName": "pug.li",
+  "version": "1.0.0",
+  "description": "URL shortener and link management. Make short links, change where they go after sharing, and see their clicks.",
+  "author": {
+    "name": "pug.li",
+    "email": "hey@pug.li",
+    "url": "https://pug.li"
+  },
+  "homepage": "https://pug.li",
+  "repository": "https://github.com/pnutmath/pugli-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://pug.li/privacy",
+  "keywords": ["url-shortener", "link-shortener", "link-management", "short-links", "utm", "qr-code", "marketing", "analytics"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "pugli",
+  "description": "The pug.li plugin for Claude Code.",
+  "owner": {
+    "name": "pug.li",
+    "email": "hey@pug.li"
+  },
+  "plugins": [
+    {
+      "name": "pugli",
+      "source": "./",
+      "description": "URL shortener and link management. Make short links, change where they go after sharing, and see their clicks."
+    }
+  ]
+}
