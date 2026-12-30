@@ -1,6 +1,6 @@
 {
   "name": "pugli",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "URL shortener and link management. Make short links, change where they go after sharing, and see their clicks.",
   "mcpServers": {
     "pugli": {

@@ -42,6 +42,7 @@ If your client cannot open a browser, make an API key under [Agent](https://app.
 - Make a short link for our pricing page and tag it for LinkedIn.
 - The pricing page moved. Update the short link.
 - How many people clicked the newsletter link this week?
+- How did the links in the Spring sale folder do this month?
 - Send iPhone visitors to the App Store and everyone else to our website.
 - Turn off the link to last month's sale.
 
@@ -53,6 +54,7 @@ If your client cannot open a browser, make an API key under [Agent](https://app.
 | `import_links` | Makes up to 50 links at once. |
 | `list_links` | Lists and searches your links. |
 | `get_link` | Shows where a link goes, its status and its clicks. Bots are counted apart from people. |
+| `get_totals` | Adds up the clicks of a folder or tag, with each link's share. |
 | `update_link` | Changes the destination, title or options. Turns a link on or off. |
 | `delete_link` | Deletes a link for good. This cannot be undone. |
 | `list_workspaces` | Lists the workspaces you share links in. |
