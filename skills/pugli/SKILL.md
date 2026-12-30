@@ -16,8 +16,10 @@ Use the MCP server at https://pug.li/mcp. The user approves you once in their br
 1. Call `create_link` with the full destination in `url`. Add a short `title` so the user can find it later.
 2. Check `status` in the answer:
    - `active`: give the user `shortUrl`.
-   - `pending`: it is being checked for scams. Wait a minute, then call `get_link`. If `inReview` is true, tell the user a person has to look at it.
+   - `pending`: it is being checked for scams. Wait a minute, then call `get_link`. If `problem` is set, tell the user what it says: the page may be offline or the address wrong. If `inReview` is true, a person has to look at it.
    - `blocked`: tell the user the destination looks unsafe. Do not try to get around it.
+
+If `existing` is true, the user already had this link and nothing new was made. Give them that one. Set `allowDuplicate` only when they want a separate link to the same page, for example to count clicks from a newsletter and a post apart.
 
 ## Options
 
@@ -44,6 +46,7 @@ Links belong to the user alone, or to a workspace they share. If the user names 
 ## Change links
 
 - Find a link with `list_links` and a `query`, then use its `id`.
+- If an `active` link has a `problem`, its page no longer opens. Tell the user, and offer to change the destination.
 - `update_link` changes the destination or title. `enabled: false` turns a link off.
 - `delete_link` cannot be undone. Ask the user first, and suggest turning the link off instead.
 
