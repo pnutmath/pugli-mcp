@@ -41,7 +41,7 @@ Links belong to the user alone, or to a workspace they share. If the user names 
 
 ## Read clicks
 
-`get_link` returns clicks by people for the last 30 days, per day, country, referring site and device, and visits by bots apart from them. Pass `days` (up to 365) for a longer time. An empty name means unknown. Totals update every 10 minutes. `sales` has a row for each currency, with amounts in its smallest unit, such as cents.
+`get_link` returns clicks by people for the last 30 days, per day, country, referring site and device, and visits by bots apart from them. Pass `days` (up to 365) for a longer time. An empty name means unknown. Totals update every 10 minutes. `qrScans` is how many of the clicks came from the link's QR code. If you draw a QR code yourself, put `?qr` after `shortUrl` in it, and only there. `sales` has a row for each currency, with amounts in its smallest unit, such as cents.
 
 For a campaign, call `get_totals` with its `folder`, its `tag` or both. It adds up the clicks of all those links and gives each link's `share` in percent. Names must match exactly, so if `linkCount` is 0, find the right name with `list_links`.
 
